@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FastRides - Long Distance Private Travel</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Navbar -->
+  <header class="navbar">
+    <div class="logo">🚗 FastRides</div>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="#booking">Book</a>
+      <a href="cars.html">Cars</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="overlay"></div>
+    <div class="hero-content">
+      <h1>FastRides</h1>
+      <p>Private Long-Distance Rides — Safe, Fast, Reliable.</p>
+      <a href="#booking" class="btn">Book a Ride</a>
+    </div>
+  </section>
+
+  <!-- Booking Section -->
+  <section id="booking" class="booking">
+    <h2>Book Your Ride</h2>
+    <p>Fill in your details to schedule your next trip.</p>
+    <form id="bookingForm" class="booking-form">
+      <input type="text" id="pickup" placeholder="Pickup Location" required />
+      <input type="text" id="dropoff" placeholder="Drop-off Location" required />
+      <input type="date" id="date" required />
+      <button type="submit" class="btn">Confirm Booking</button>
+    </form>
+  </section>
+
+  <!-- Featured Cars Preview -->
+<section class="featured-cars">
+  <h2>Our Fleet</h2>
+  <p>Choose from our premium selection of vehicles</p>
+  <div class="cars-grid">
+    <div class="car-card">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/6/66/2015_Toyota_Fortuner_%28New_Zealand%29.jpg" alt="Toyota Fortuner">
+      <h3>Toyota Fortuner</h3>
+      <p>Popular SUV for family trips</p>
+      <a href="cars.html" class="btn-secondary">View Details</a>
+    </div>
+    <div class="car-card">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/b/b7/2017_Ford_Ranger_Limited.jpg" alt="Ford Ranger">
+      <h3>Ford Ranger</h3>
+      <p>Powerful bakkie for any terrain</p>
+      <a href="cars.html" class="btn-secondary">View Details</a>
+    </div>
+    <div class="car-card">
+      <img src="https://houseandleisure.co.za/wp-content/uploads/2022/12/Mercedes-Benz-1024x628.jpg" alt="VW Polo">
+      <h3>Mercedes V-Class </h3>
+      <p>Luxury people carrier</p>
+      <a href="cars.html" class="btn-secondary">View Details</a>
+    </div>
+    <div class="car-card">
+      <img src="https://media.istockphoto.com/id/535448652/photo/mercedes-benz-g-class-on-the-road.jpg?s=1024x1024&w=is&k=20&c=4vNI_FDz-VwCuhh4LAxSnzx80e2xT3B85Q0XUpYnrzA=" alt="BMW 3 Series">
+      <h3>Mercedes G-Wagon</h3>
+      <p>Ultimate luxury SUV</p>
+      <a href="cars.html" class="btn-secondary">View Details</a>
+    </div>
+  </div>
+  <div class="text-center">
+    <a href="cars.html" class="btn">View All Cars</a>
+  </div>
+</section>
+
+  <!-- Quick About -->
+  <section class="quick-about">
+    <h2>Why Choose FastRides?</h2>
+    <div class="features">
+      <div class="feature">
+        <h3>🚗 Safe & Reliable</h3>
+        <p>Verified drivers and well-maintained vehicles</p>
+      </div>
+      <div class="feature">
+        <h3>💰 Affordable</h3>
+        <p>Competitive pricing for long-distance travel</p>
+      </div>
+      <div class="feature">
+        <h3>⭐ Comfort</h3>
+        <p>Spacious and comfortable rides</p>
+      </div>
+    </div>
+    <div class="text-center">
+      <a href="about.html" class="btn">Learn More About Us</a>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 FastRides | Built by Sekoai</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

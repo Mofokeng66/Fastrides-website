@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact Us - FastRides</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Navbar -->
+  <header class="navbar">
+    <div class="logo">🚗 FastRides</div>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="index.html#booking">Book</a>
+      <a href="cars.html">Cars</a>
+      <a href="about.html">About</a>
+      <a href="contact.html" class="active">Contact</a>
+    </nav>
+  </header>
+
+  <!-- Contact Header -->
+  <section class="page-header">
+    <h1>Contact Us</h1>
+    <p>Get in touch with the FastRides team</p>
+  </section>
+
+  <!-- Contact Content -->
+  <section class="contact-page">
+    <div class="contact-container">
+      <div class="contact-info">
+        <h2>Get In Touch</h2>
+        <p>We're here to help you with your travel needs. Reach out to us through any of the following channels:</p>
+        
+        <div class="contact-details">
+          <div class="contact-item">
+            <h3>📧 Email</h3>
+            <p>support@fastrides.co.za</p>
+            <p>bookings@fastrides.co.za</p>
+          </div>
+          
+          <div class="contact-item">
+            <h3>📞 Phone</h3>
+            <p>+27 60 473 8954</p>
+            <p>+27 63 581 0858</p>
+          </div>
+          
+          <div class="contact-item">
+            <h3>📍 Location</h3>
+            <p>123 Main Street</p>
+            <p>Johannesburg, South Africa</p>
+            <p>2000</p>
+          </div>
+          
+          <div class="contact-item">
+            <h3>🕒 Business Hours</h3>
+            <p>Monday - Friday: 6:00 AM - 10:00 PM</p>
+            <p>Saturday - Sunday: 7:00 AM - 9:00 PM</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="contact-form">
+        <h2>Send us a Message</h2>
+        <form id="contactForm">
+          <div class="form-group">
+            <input type="text" id="name" placeholder="Your Name" required>
+          </div>
+          <div class="form-group">
+            <input type="email" id="email" placeholder="Your Email" required>
+          </div>
+          <div class="form-group">
+            <input type="tel" id="phone" placeholder="Your Phone Number">
+          </div>
+          <div class="form-group">
+            <select id="subject" required>
+              <option value="">Select Subject</option>
+              <option value="booking">Booking Inquiry</option>
+              <option value="support">Customer Support</option>
+              <option value="complaint">Complaint</option>
+              <option value="partnership">Partnership</option>
+              <option value="other">Other</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <textarea id="message" placeholder="Your Message" rows="5" required></textarea>
+          </div>
+          <button type="submit" class="btn">Send Message</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ Section -->
+  <section class="faq">
+    <h2>Frequently Asked Questions</h2>
+    <div class="faq-items">
+      <div class="faq-item">
+        <h3>How far in advance should I book?</h3>
+        <p>We recommend booking at least 24 hours in advance, but same-day bookings are also available subject to driver availability.</p>
+      </div>
+      <div class="faq-item">
+        <h3>What payment methods do you accept?</h3>
+        <p>We accept cash, credit cards, and digital payments including EFT and mobile money.</p>
+      </div>
+      <div class="faq-item">
+        <h3>Are your drivers verified?</h3>
+        <p>Yes, all our drivers undergo thorough background checks and are professionally trained.</p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 FastRides | Built by Sekoai</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
